@@ -1,4 +1,4 @@
-const A = "/assets/";
+const A = "./assets/";
 export const img = (name) => A + name + ".webp";
 export const moods = [
   "Отличное",
